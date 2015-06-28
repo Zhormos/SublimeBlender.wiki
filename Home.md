@@ -1,3 +1,3 @@
 Welcome to the SublimeBlender wiki!
 
-[[Module loading tips]]
+[[Reload Module Feature Howto]]
