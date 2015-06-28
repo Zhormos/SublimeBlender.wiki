@@ -7,4 +7,4 @@ This is how to use the reload the addon module feature.
 
 3. Open the addon python file in Sublime Text
 
-4. Make sure Blender is running and [SublimeBlender]() connection is open.
+4. Make sure Blender is running and [SublimeBlender](https://github.com/svenfraeys/SublimeBlenderAddon) connection is open.
