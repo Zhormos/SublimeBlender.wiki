@@ -1,0 +1,6 @@
+This is how to use the reload the addon module feature.
+1. Create your addon directory for Blender in the place where Blender addons are stored e.g. in Windows it is `%appdata%\Blender Foundation\Blender\2.75\scripts\addons` (your version number may be different).
+
+2. Name this directory with exactly the same name as the addon name that will be registered in Blender.
+
+ 
